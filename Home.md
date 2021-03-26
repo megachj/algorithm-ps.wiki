@@ -1,1 +1,1 @@
-Welcome to the study.java.algorithm wiki!
+Welcome to algorithm wiki!
